@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | A.s Printings</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Spinning Logo Animation */
+    .brand img {
+        animation: logo-spin 10s linear infinite;
+    }
+    @keyframes logo-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    /* Price Stat Alignment */
+    .price-container {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 20px;
+    }
+    
+    .price-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start; /* Aligns label directly under the price */
+    }
+
+    .price-number {
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: var(--accent);
+        line-height: 1;
+    }
+
+    .price-label {
+        font-size: 1.1rem;
+        color: var(--muted);
+        margin-top: 5px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    .color-text {
+        color: var(--accent-2);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar glass">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/Mangalmay & Partners.png" alt="A.s Printings logo" />
+        <span>A.s Printings</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="printing.html">Printing</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="sub-hero">
+    <h1 class="reveal">About A.s Printings</h1>
+    <p class="reveal delay-1">High-quality, reliable, and affordable document solutions.</p>
+  </header>
+
+  <section class="section">
+    <div class="grid two-col">
+        <div class="reveal">
+            <h2>Who We Are</h2>
+            <p>At <strong>A.s Printings</strong>, we focus on helping individuals and businesses get their digital files onto paper with perfect clarity. From bulk reports to premium photo prints, we treat every job with professional care.</p>
+            <p style="margin-top: 15px;">Our mission is to provide the fastest turnaround times without compromising on the deep blacks of a text document or the vibrant colors of a photograph.</p>
+        </div>
+
+        <div class="reveal delay-1">
+            <div class="price-container">
+                <div class="price-item">
+                    <span class="price-number">₹5</span>
+                    <span class="price-label">B&W Starting Rate</span>
+                </div>
+
+                <div class="price-item">
+                    <span class="price-number color-text">₹10</span>
+                    <span class="price-label">Color Starting Rate</span>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="foot-brand">
+        <strong>A.s Printings</strong>
+      </div>
+      <p class="copy">© <span id="year"></span> A.s Printings.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

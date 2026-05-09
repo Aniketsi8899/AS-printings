@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | A.s Printings </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar glass">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/Mangalmay & Partners.png" alt="Logo" />
+        <span>A.s Printings</span>
+      </a>
+
+      <input id="nav-toggle" type="checkbox" aria-label="Open menu">
+      <label for="nav-toggle" class="burger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#why">Why Us</a></li>
+        <li><a href="about.html" class="btn-link">About Us</a></li>
+        <li><a href="contact.html" class="btn-primary active">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="sub-hero">
+    <h1 class="reveal">Get in Touch</h1>
+    <p class="reveal delay-1">Tell us about your Query and we’ll respond quickly.</p>
+  </header>
+
+  <section class="section">
+    <form class="contact-form reveal" action="https://formsubmit.co/aniket489q@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New enquiry - A.s Printings">
+      <input type="hidden" name="_captcha" value="false">
+      <label>
+        <span>Your Name</span>
+        <input type="text" name="name" required />
+      </label>
+      <label>
+        <span>Your Email</span>
+        <input type="email" name="email" required />
+      </label>
+      <label>
+        <span>Phone (optional)</span>
+        <input type="tel" name="phone" />
+      </label>
+      <label class="full">
+        <span>Your Message</span>
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn-primary big">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="foot-brand">
+        <img src="assets/Mangalmay & Partners.png" alt="Logo small">
+        <strong>A.s Printings</strong>
+      </div>
+      <ul class="foot-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <p class="copy">© <span id="year"></span> A.s Printings. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

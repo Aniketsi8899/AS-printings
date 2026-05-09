@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Prints | A.s Printings</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .print-zone { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 40px; }
+    .order-card { background: var(--card); border: 1px solid var(--border); padding: 30px; border-radius: 16px; border-top: 4px solid var(--muted); }
+    .color-zone { border-top-color: var(--accent-2); }
+    .hidden-form { display: none; margin-top: 20px; animation: fadeIn 0.5s ease; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @media (max-width: 800px) { .print-zone { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav class="navbar glass">
+    <div class="nav-inner">
+      <a href="index.html" class="brand"><span>A.s Printings</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="printing.html" class="active">Printing</a></li> 
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="sub-hero">
+    <h1>Choose Your Print Type</h1>
+    <p>Get instant estimates by typing the page count in the message box.</p>
+  </header>
+
+  <section class="section">
+    <div class="print-zone">
+      <div class="order-card reveal">
+        <h2>B&W Prints (₹5/pg)</h2>
+        <button class="btn-outline" onclick="showForm('bw-form', this)">Print Now (B&W)</button>
+        <div id="bw-form" class="hidden-form">
+          <form action="https://formsubmit.co/aniket489q@gmail.com" method="POST" enctype="multipart/form-data">
+            <input type="hidden" name="Print_Type" value="B&W Print">
+            <input type="text" name="name" placeholder="Your Name" required style="width:100%; margin-bottom:10px; padding:10px; background:var(--bg); color:white; border:1px solid var(--border);">
+            <input type="file" name="attachment" required style="margin-bottom:10px;">
+            <textarea name="message" placeholder="Example: I need 20 pages..." required style="width:100%; height:80px; padding:10px; background:var(--bg); color:white; border:1px solid var(--border);"></textarea>
+            <button type="submit" class="btn-primary" style="width:100%; margin-top:10px;">Send Order</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="order-card color-zone reveal delay-1">
+        <h2>Color Prints (₹10/pg)</h2>
+        <button class="btn-primary" onclick="showForm('color-form', this)">Print Now (Color)</button>
+        <div id="color-form" class="hidden-form">
+          <form action="https://formsubmit.co/aniket489q@gmail.com" method="POST" enctype="multipart/form-data">
+            <input type="hidden" name="Print_Type" value="Color Print">
+            <input type="text" name="name" placeholder="Your Name" required style="width:100%; margin-bottom:10px; padding:10px; background:var(--bg); color:white; border:1px solid var(--border);">
+            <input type="file" name="attachment" required style="margin-bottom:10px;">
+            <textarea name="message" placeholder="Example: I need 5 pages..." required style="width:100%; height:80px; padding:10px; background:var(--bg); color:white; border:1px solid var(--border);"></textarea>
+            <button type="submit" class="btn-primary" style="width:100%; margin-top:10px;">Send Order</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
